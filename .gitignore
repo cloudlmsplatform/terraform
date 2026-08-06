@@ -1,2 +1,27 @@
-.terraform*
+# Local .terraform directories
+**/.terraform/
+terraform*
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude all .tfvars files, which often contain sensitive data
+*.tfvars
+*.tfvars.json
+
+# Ignore override files as they may contain local updates
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Include default terraform CLI configuration file
+.terraformrc
+terraform.rc
 .git
+# CLI local workspace state
+.terraform.lock.hcl
