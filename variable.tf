@@ -1,16 +1,25 @@
-variable "ami" {
+/*variable "ami" {
   default = "ami-035827357e3c7e810"
   description = "it is ami of ec2"
-}
+}*/
 
 variable "instancetype" {
-  default = "t3.micro"
+  type = string
   description = "instancetype choosen t3.micro"
 }
 
 variable "keypair" {
-  default = "training"
+  type = string
 }
 variable "subnet" {
-  default = "subnet-0bcc30caff315eb5e"
+  type = string
+}
+variable "instancename" {
+  type = string
+}
+variable "environment" {
+  type = string
+}
+variable "vpc_security_group_ids" {
+  type = string
 }
